@@ -286,6 +286,14 @@ section { padding: 88px 0; }
   font-size: 0.9rem;
   padding: 24px;
 }
+.headshot {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 0 16px 40px rgba(2,44,84,0.14);
+}
 .section-navy .headshot-placeholder {
   background: rgba(255,255,255,0.06);
   border-color: rgba(255,255,255,0.3);
