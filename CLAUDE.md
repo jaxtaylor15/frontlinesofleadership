@@ -51,7 +51,7 @@ The flagship program page, using the copy below.
 About the Front Lines of Leadership podcast: what it covers, why it exists, where to listen (Spotify, Apple Podcasts, YouTube), and space for featured or recent episodes.
 
 ### 4. About (`about.html`)
-Jackson Taylor's story: founder of Front Lines of Leadership, host of the podcast, and law student at the University of Kansas School of Law. Include a headshot placeholder and a call to action to connect or book a call.
+Jackson Taylor's story: founder of Front Lines of Leadership and host of the podcast. Include a headshot placeholder and a call to action to connect or book a call.
 
 ## Advisory Circle rules
 - Do **not** describe the Advisory Circle as a program for students or college athletes; it is for professionals who can invest in their own growth.
@@ -63,7 +63,7 @@ Jackson Taylor's story: founder of Front Lines of Leadership, host of the podcas
 
 **Front Lines Advisory Circle**
 
-The Front Lines Advisory Circle is a six-month program for established and emerging professionals, managers, and business owners who are ready to invest in their growth. You get private access to your own advisor — an accomplished founder, executive, or leader from Jackson's personal network — along with personal coaching from Jackson Taylor, so you can lead with more clarity, confidence, and impact.
+The Front Lines Advisory Circle is a six-month program for established and emerging professionals, managers, and business owners who are ready to invest in their growth. You get private access to your own advisor — an accomplished founder, executive, or leader from Jackson's personal network — along with personal coaching from Jackson Taylor, so you can become the leader you know you can be.
 
 **What you'll walk away with**
 - **Clarity on who you are as a leader.** Defined values and a leadership identity that guide how you show up and make decisions.
