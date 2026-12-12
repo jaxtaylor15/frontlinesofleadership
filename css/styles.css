@@ -200,13 +200,14 @@ section { padding: 88px 0; }
 .hero {
   padding: 112px 0 104px;
   background:
+    url("../images/topo-light.svg") center / cover no-repeat,
     linear-gradient(180deg, var(--white) 0%, var(--off-white) 100%);
   border-bottom: 1px solid var(--border);
 }
 .hero .lead { max-width: 640px; }
 .page-hero {
   padding: 88px 0 72px;
-  background: var(--navy);
+  background: url("../images/topo-dark.svg") center / cover no-repeat, var(--navy);
   color: var(--white);
 }
 .page-hero h1 { color: var(--white); }
