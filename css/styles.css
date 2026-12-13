@@ -226,6 +226,13 @@ section { padding: 88px 0; }
 
 /* ---------- Cards ---------- */
 .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+.columns-divided { gap: 0; }
+.columns-divided > div { padding-right: 56px; }
+.columns-divided > div + div {
+  padding-right: 0;
+  padding-left: 56px;
+  border-left: 2px solid var(--gold);
+}
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
 .card {
@@ -536,6 +543,14 @@ section { padding: 88px 0; }
   .hero { padding: 72px 0 64px; }
   .page-hero { padding: 64px 0 52px; }
   .grid-2 { grid-template-columns: 1fr; }
+  .columns-divided > div { padding-right: 0; }
+  .columns-divided > div + div {
+    padding-left: 0;
+    padding-top: 40px;
+    margin-top: 40px;
+    border-left: 0;
+    border-top: 2px solid var(--gold);
+  }
   .stat-row { gap: 10px; }
   .stat { padding: 18px 8px; }
   .stat-number { font-size: 2rem; }
